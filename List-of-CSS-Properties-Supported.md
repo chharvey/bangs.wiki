@@ -74,8 +74,13 @@ list-style-type     | `.!lst:` | 25f12a4 | stable  |
 list-style-position | `.!lsp:` | 3456b7d | stable  |
 list-style-image    | `.!lsi:` | 7598627 | stable  |
 color               | `.!c:`   | a12c6a9 | stable  | opinionated sol/lun colors supported
-cursor              | xxxxxxx  | xxxxxxx | removed | too many possible values
-transition          | xxxxxxx  | xxxxxxx | removed | too many possible values
+
+### Other
+
+property   | abbr     | commit  | status  | notes
+---------- | ------   | ------- | ------- | -----
+cursor     | xxxxxxx  | xxxxxxx | removed | too many possible values
+transition | xxxxxxx  | xxxxxxx | removed | too many possible values
 
 ## Statuses
 
