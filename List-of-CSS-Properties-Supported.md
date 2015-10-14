@@ -74,19 +74,14 @@ list-style-type     | `.!lst:` | 25f12a4 | stable  |
 list-style-position | `.!lsp:` | 3456b7d | stable  |
 list-style-image    | `.!lsi:` | 7598627 | stable  |
 color               | `.!c:`   | a12c6a9 | stable  | opinionated sol/lun colors supported
-cursor              | xxxxxxx  | xxxxxxx | removed |  too many possible values
+cursor              | xxxxxxx  | xxxxxxx | removed | too many possible values
 transition          | xxxxxxx  | xxxxxxx | removed | too many possible values
 
 ## Statuses
 
-### Stable (green)
-The following properties are fullyl supported on the `gh-pages` (master) branch, and are released.
-
-### Beta (yellow)
-The work on these properties has been complete, on the `dev` branch, and will be released soon.
-
-### On Hold (blue)
-These properties are not supported yet but may become supported in the future.
-
-### Removed (gray)
-A decision has been made to abandon support for these properties now and in the future.
+Status | Description
+------ | -----------
+**stable**  | fully supported on the `gh-pages` (master) branch, and released
+**beta**    | work has been complete, on the `dev` branch, and will be released soon
+**on hold** | not supported yet but may become supported in the future
+**removed** | support has been abandoned
