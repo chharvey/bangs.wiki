@@ -41,13 +41,13 @@ font-variant   | `.!fv` | 2fc3b9d | stable  |
 font-weight    | `.!fw` | 3ac1a52 | stable  |
 font-size      | `.!fz` | d4df191 | stable  | h1–h6 values from xmeter
 font-family    | `.!ff` | c4d79cd | stable  |
-line-height    | `.!lh` | xxxxxxx | on hold | may only add support for `0`
-letter-spacing | `.!ls` | xxxxxxx | on hold | may only add support for `0`
-word-spacing   | `.!ws` | xxxxxxx | on hold | may only add support for `0`
+line-height    | `.!lh` | be44488 | beta    |
+letter-spacing | `.!ls` | 24a0983 | beta    |
+word-spacing   | `.!ws` | 38f5435 | beta    |
 text-align     | `.!ta` | 82b24a1 | stable  | `justify-all` not supported
-text-indent    | `.!ti` | xxxxxxx | on hold | may only add support for `0`
-white-space    | `.!ws` | 0868329 | stable  | *must* rename to another abbr
-overflow-wrap  | `.!ww` | xxxxxxx | on hold | formerly `word-wrap`
+text-indent    | `.!ti` | 070952a | beta    |
+white-space    | `.!sp` | 0868329 | stable  | `each-line`, `hanging` not supported
+overflow-wrap  | `.!ww` | a6656c5 | beta    | formerly `word-wrap`
 page-break-before, page-break-after | `.!pbb:`, `.!pba:`| e8aa4b0 | stable |
 
 ### Box Cosmetics
@@ -64,8 +64,8 @@ background-attachment | `.!ba` | 7f839d4 | beta    |
 background-origin     | `.!bo` | 7f839d4 | beta    |
 background-clip       | `.!bx` | 7f839d4 | beta    |
 background-color      | `.!bc` | ad184b0 | stable  | opinionated sol/lun colors supported
-overflow              | `.!of` | xxxxxxx | on hold |
-opacity               | `.!o`  | xxxxxxx | on hold | may add `0` and `1`
+overflow              | `.!of` | 74a1393 | beta    |
+opacity               | `.!o`  | 5e327a4 | beta    | `0`, `0.5`, and `1` supported
 visibility            | `.!v`  | d02123b | stable  |
 
 ### Text Cosmetics
@@ -76,7 +76,7 @@ text-rendering      | `.!tr`  | e577c56 | stable  |
 text-transform      | `.!tt`  | 3e3e6a6 | stable  |
 text-decoration     | `.!td`  | d309977 | stable  |
 text-shadow         | xxxxxx  | xxxxxxx | removed | too many possible values
-text-overflow       | `.!to`  | xxxxxxx | on hold |
+text-overflow       | `.!to`  | 6c1dcfc | beta    |
 list-style-type     | `.!lst` | 25f12a4 | stable  |
 list-style-position | `.!lsp` | 3456b7d | stable  |
 list-style-image    | `.!lsi` | 7598627 | stable  |
