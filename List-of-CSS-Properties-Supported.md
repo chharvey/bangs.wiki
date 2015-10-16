@@ -10,16 +10,16 @@ display         | `.!d`  | a1a4b80 | stable  |
 position        | `.!ps` | 790c49b | stable  |
 float           | `.!fl` | 18d1ebd | stable  |
 clear           | `.!cl` | 18d1ebd | stable  |
-z-index         | xxxxxx | xxxxxxx | removed | too many possible values
+z-index         | xxxxxx | xxxxxxx | on hold | may use same values of (flex-) order
 vertical-align  | `.!va` | c7acec7 | stable  |
-flex-direction  | `.!xd` | xxxxxxx | on hold |
-flex-wrap       | `.!xw` | xxxxxxx | on hold |
-justify-content | `.!xj` | 10f62d0 | stable  | old abbr of `.j:`
-align-items     | `.!xi` | xxxxxxx | on hold |
-align-content   | `.!xc` | xxxxxxx | on hold |
-flex            | `.!xx` | xxxxxxx | on hold |
-order           | `.!xo` | 6aa1a72 | stable  | old abbr of `.o:`
-align-self      | `.!xs` | xxxxxxx | on hold |
+flex-direction  | `.!xd` | 6f068f6 | beta    |
+flex-wrap       | `.!xw` | 6f068f6 | beta    |
+justify-content | `.!xj` | 10f62d0 | stable  | old abbr: `.j:`
+align-content   | `.!xc` | 6f068f6 | beta    |
+align-items     | `.!xi` | 6f068f6 | beta    |
+flex            | `.!xx` | xxxxxxx | removed | too many values
+order           | `.!xo` | 6aa1a72 | stable  | old abbr: `.o:`
+align-self      | `.!xs` | 6f068f6 | beta    |
 
 ### Box Structure
 
