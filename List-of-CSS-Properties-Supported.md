@@ -10,7 +10,7 @@ display         | `.!d`  | a1a4b80 | stable  |
 position        | `.!ps` | 790c49b | stable  |
 float           | `.!fl` | 18d1ebd | stable  |
 clear           | `.!cl` | 18d1ebd | stable  |
-z-index         | xxxxxx | xxxxxxx | on hold | may use same values of (flex-) order
+z-index         | `.!z`  | 2856ac6 | beta    | uses same values of (flex-) order
 vertical-align  | `.!va` | c7acec7 | stable  |
 flex-direction  | `.!xd` | 6f068f6 | beta    |
 flex-wrap       | `.!xw` | 6f068f6 | beta    |
@@ -80,6 +80,7 @@ text-overflow       | `.!to`  | 6c1dcfc | beta    |
 list-style-type     | `.!lst` | 25f12a4 | stable  |
 list-style-position | `.!lsp` | 3456b7d | stable  |
 list-style-image    | `.!lsi` | 7598627 | stable  |
+quotes              | xxxxxxx | xxxxxxx | removed | other than `none`, values are strings
 color               | `.!c`   | a12c6a9 | stable  | opinionated sol/lun colors supported
 
 ### Other
