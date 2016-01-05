@@ -77,7 +77,7 @@ text-transform      | `.!tt`  | 3e3e6a6 | stable  |
 text-decoration     | `.!td`  | d309977 | stable  |
 text-shadow         | xxxxxx  | xxxxxxx | removed | too many possible values
 text-overflow       | `.!to`  | 6c1dcfc | stable  |
-list-style-type     | `.!lst` | 25f12a4 | stable  |
+list-style-type     | `.!lst` | 25f12a4 | stable  | only ordered list markers supported; unordered may come later
 list-style-position | `.!lsp` | 3456b7d | stable  |
 list-style-image    | `.!lsi` | 7598627 | stable  |
 quotes              | xxxxxxx | xxxxxxx | removed | other than `none`, values are strings
