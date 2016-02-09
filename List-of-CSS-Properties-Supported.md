@@ -48,6 +48,8 @@ text-align     | `.!ta` | 82b24a1 | stable  | `justify-all` not supported
 text-indent    | `.!ti` | 070952a | stable  |
 white-space    | `.!sp` | 0868329 | stable  | `each-line`, `hanging` not supported
 overflow-wrap  | `.!ww` | a6656c5 | stable  | formerly `word-wrap`
+column-count   | `.!cc` | d3b5c42 | beta    |
+column-width   | `.!cw` | xxxxxxx | on hold | add upon install of xmeter@3.6.0
 page-break-before, page-break-after | `.!pbb:`, `.!pba:`| e8aa4b0 | stable |
 
 ### Box Cosmetics
