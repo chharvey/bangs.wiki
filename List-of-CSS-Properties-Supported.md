@@ -7,7 +7,7 @@
 property        | abbr   | commit  | status  | notes
 --------        | ----   | ------  | ------  | -----
 display         | `.-d`  | a1a4b80 | stable  |
-position        | `.-ps` | 790c49b | stable  |
+position        | `.-ps` | 790c49b | stable  | and `sticky`
 float           | `.-fl` | 18d1ebd | stable  |
 clear           | `.-cl` | 18d1ebd | stable  |
 z-index         | `.-z`  | 2856ac6 | stable  | uses same values of (flex-) order
@@ -48,17 +48,17 @@ text-align     | `.-ta` | 82b24a1 | stable  | `justify-all` not supported
 text-indent    | `.-ti` | 070952a | stable  |
 white-space    | `.-sp` | 0868329 | stable  | `each-line`, `hanging` not supported
 overflow-wrap  | `.-ww` | a6656c5 | stable  | formerly `word-wrap`
-column-count   | `.-cc` | d3b5c42 | beta    |
-column-width   | `.-cw` | xxxxxxx | on hold | add upon install of xmeter@3.6.0
+column-count   | `.-cc` | d3b5c42 | stable  |
+column-width   | `.-cw` | 99dae57 | stable  |
 page-break-before, page-break-after | `.-pbb`, `.-pba`| e8aa4b0 | stable |
 
 ### Box Cosmetics
 
-property              | abbr    | commit  | status  | notes
---------              | ----    | ------  | ------  | -----
+property              | abbr   | commit  | status  | notes
+--------              | ----   | ------  | ------  | -----
 border                | xxxxxx | xxxxxxx | removed | too many possible values
 outline               | xxxxxx | xxxxxxx | removed | too many possible values
-box-shadow            | xxxxxx | xxxxxxx | removed | too many possible values
+box-shadow            | `.-bs` | e12ff9e | stable  |
 background-image      | `.-bi` | 25dc49b | stable  |
 background-size       | `.-bz` | 7f839d4 | stable  |
 background-repeat     | `.-br` | 7f839d4 | stable  |
@@ -77,7 +77,7 @@ property            | abbr    | commit  | status  | notes
 text-rendering      | `.-tr`  | e577c56 | stable  |
 text-transform      | `.-tt`  | 3e3e6a6 | stable  |
 text-decoration     | `.-td`  | d309977 | stable  |
-text-shadow         | xxxxxx  | xxxxxxx | removed | too many possible values
+text-shadow         | `.-ts`  | e12ff9e | stable  |
 text-overflow       | `.-to`  | 6c1dcfc | stable  |
 list-style-type     | `.-lst` | 25f12a4 | stable  |
 list-style-position | `.-lsp` | 3456b7d | stable  |
