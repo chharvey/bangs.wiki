@@ -74,7 +74,7 @@ visibility            | `.-v`  | d02123b | stable  |
 
 property            | abbr    | commit  | status  | notes
 --------            | ----    | ------  | ------  | -----
-text-rendering      | `.-tr`  | e577c56 | stable  |
+text-rendering      | `.-tr`  | xxxxxxx | removed | not a CSS property (added in e577c56, removed in 6b3d287)
 text-transform      | `.-tt`  | 3e3e6a6 | stable  |
 text-decoration     | `.-td`  | d309977 | stable  |
 text-shadow         | `.-ts`  | e12ff9e | stable  |
