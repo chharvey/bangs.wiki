@@ -4,22 +4,22 @@
 
 ### Layout
 
-property        | abbr   | commit  | status  | notes
---------        | ----   | ------  | ------  | -----
-display         | `.-d`  | a1a4b80 | stable  |
-position        | `.-ps` | 790c49b | stable  | and `sticky`
-float           | `.-fl` | 18d1ebd | stable  |
-clear           | `.-cl` | 18d1ebd | stable  |
-z-index         | `.-z`  | 2856ac6 | stable  | uses same values of (flex-) order
-vertical-align  | `.-va` | c7acec7 | stable  |
-flex-direction  | `.-xd` | 6f068f6 | stable  |
-flex-wrap       | `.-xw` | 6f068f6 | stable  |
-justify-content | `.-xj` | 10f62d0 | stable  | old abbr: `.-j`
-align-content   | `.-xc` | 6f068f6 | stable  |
-align-items     | `.-xi` | 6f068f6 | stable  |
-flex            | `.-xx` | xxxxxxx | removed | too many values
-order           | `.-xo` | 6aa1a72 | stable  | old abbr: `.-o`
-align-self      | `.-xs` | 6f068f6 | stable  |
+property        | abbr    | commit  | status  | notes
+--------        | ----    | ------  | ------  | -----
+display         | `.-d`   | a1a4b80 | stable  |
+position        | `.-ps`  | 790c49b | stable  | and `sticky`
+float           | `.-fl`  | 18d1ebd | stable  |
+clear           | `.-cl`  | 18d1ebd | stable  |
+z-index         | `.-z`   | 2856ac6 | stable  | uses same values of (flex-) order
+vertical-align  | `.-va`  | c7acec7 | stable  |
+flex-direction  | `.-xd`  | 6f068f6 | stable  |
+flex-wrap       | `.-xw`  | 6f068f6 | stable  |
+justify-content | `.-xjc` | 10f62d0 | stable  | old abbr: `.-jc`
+align-content   | `.-xac` | 6f068f6 | stable  | old abbr: `.-xc`
+align-items     | `.-xai` | 6f068f6 | stable  | old abbr: `.-xi`
+align-self      | `.-xas` | 6f068f6 | stable  | old abbr: `.-xs`
+order           | `.-xo`  | 6aa1a72 | stable  | old abbr: `.-o`
+flex            | `.-xx`  | xxxxxxx | removed | too many values
 
 ### Box Structure
 
@@ -28,8 +28,8 @@ property   | abbr   | commit  | status  | notes
 box-sizing | `.-b`  | b10a286 | stable  |
 width      | `.-w`  | a74a2f7 | stable  |
 height     | `.-h`  | xxxxxxx | on hold | may use width values
-padding    | `.-p`  | 62d919c | stable  |
-margin     | `.-m`  | 2137166 | stable  |
+padding    | `.-p*` | 62d919c | stable  |
+margin     | `.-m*` | 2137166 | stable  |
 transform  | xxxxxx | xxxxxxx | removed | too many possible values
 
 ### Text Structure
@@ -39,7 +39,7 @@ property       | abbr   | commit  | status  | notes
 font-style     | `.-fs` | cef5817 | stable  |
 font-variant   | `.-fv` | 2fc3b9d | stable  |
 font-weight    | `.-fw` | 3ac1a52 | stable  |
-font-size      | `.-fz` | d4df191 | stable  | powers of 2 multiples of 16px 
+font-size      | `.-fz` | d4df191 | stable  | powers of 2 multiples of 16px
 font-family    | `.-ff` | c4d79cd | stable  |
 line-height    | `.-lh` | be44488 | stable  |
 letter-spacing | `.-ls` | 24a0983 | stable  |
@@ -58,14 +58,15 @@ property              | abbr   | commit  | status  | notes
 --------              | ----   | ------  | ------  | -----
 border                | xxxxxx | xxxxxxx | removed | too many possible values
 outline               | xxxxxx | xxxxxxx | removed | too many possible values
-box-shadow            | `.-bs` | e12ff9e | stable  |
 background-image      | `.-bi` | 25dc49b | stable  |
+background-position   | `.-bp` | 0a81684 | beta    |
 background-size       | `.-bz` | 7f839d4 | stable  |
-background-repeat     | `.-br` | 7f839d4 | stable  |
+background-repeat     | `.-br` | 7f839d4 | stable  | `space`, `round` not supported
 background-attachment | `.-ba` | 7f839d4 | stable  |
 background-origin     | `.-bo` | 7f839d4 | stable  |
 background-clip       | `.-bx` | 7f839d4 | stable  |
 background-color      | `.-bc` | ad184b0 | stable  |
+box-shadow            | `.-bs` | e12ff9e | stable  |
 overflow              | `.-of` | 74a1393 | stable  |
 opacity               | `.-o`  | 5e327a4 | stable  | `0`, `0.5`, and `1` supported
 visibility            | `.-v`  | d02123b | stable  |
