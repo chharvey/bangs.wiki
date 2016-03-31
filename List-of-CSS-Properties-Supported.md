@@ -25,7 +25,7 @@ flex            | `.-xx`  | xxxxxxx | removed | too many values
 
 property   | abbr   | commit  | status  | notes
 --------   | ----   | ------  | ------  | -----
-box-sizing | `.-b`  | b10a286 | stable  |
+box-sizing | `.-xz` | b10a286 | stable  |
 width      | `.-w`  | a74a2f7 | stable  |
 height     | `.-h`  | xxxxxxx | on hold | may use width values
 padding    | `.-p*` | 62d919c | stable  |
@@ -57,6 +57,10 @@ page-break-before, page-break-after | `.-pbb`, `.-pba`| e8aa4b0 | stable |
 property              | abbr   | commit  | status  | notes
 --------              | ----   | ------  | ------  | -----
 border                | xxxxxx | xxxxxxx | removed | too many possible values
+border-width          | `.-rw` | xxxxxxx | on hold | adding in v0.9.0+
+border-style          | `.-rs` | xxxxxxx | beta    | adding in v0.8.0
+border-color          | `.-rc` | xxxxxxx | beta    | adding in v0.8.0
+border-radius         | `.-rr` | xxxxxxx | on hold | adding in v0.9.0+
 outline               | xxxxxx | xxxxxxx | removed | too many possible values
 background-image      | `.-bi` | 25dc49b | stable  |
 background-position   | `.-bp` | 0a81684 | beta    |
@@ -64,9 +68,9 @@ background-size       | `.-bz` | 7f839d4 | stable  |
 background-repeat     | `.-br` | 7f839d4 | stable  | `space`, `round` not supported
 background-attachment | `.-ba` | 7f839d4 | stable  |
 background-origin     | `.-bo` | 7f839d4 | stable  |
-background-clip       | `.-bx` | 7f839d4 | stable  |
+background-clip       | `.-bk` | 7f839d4 | stable  |
 background-color      | `.-bc` | ad184b0 | stable  |
-box-shadow            | `.-bs` | e12ff9e | stable  |
+box-shadow            | `.-xs` | e12ff9e | stable  |
 overflow              | `.-of` | 74a1393 | stable  |
 opacity               | `.-o`  | 5e327a4 | stable  | `0`, `0.5`, and `1` supported
 visibility            | `.-v`  | d02123b | stable  |
