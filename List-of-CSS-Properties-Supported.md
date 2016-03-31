@@ -58,8 +58,8 @@ property              | abbr   | commit  | status  | notes
 --------              | ----   | ------  | ------  | -----
 border                | xxxxxx | xxxxxxx | removed | too many possible values
 border-width          | `.-rw` | xxxxxxx | on hold | adding in v0.9.0+
-border-style          | `.-rs` | xxxxxxx | beta    | adding in v0.8.0
-border-color          | `.-rc` | xxxxxxx | beta    | adding in v0.8.0
+border-style          | `.-rs` | bbbb455 | beta    |
+border-color          | `.-rc` | 0001b5a | beta    |
 border-radius         | `.-rr` | xxxxxxx | on hold | adding in v0.9.0+
 outline               | xxxxxx | xxxxxxx | removed | too many possible values
 background-image      | `.-bi` | 25dc49b | stable  |
