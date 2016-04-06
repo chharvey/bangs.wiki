@@ -8,6 +8,10 @@ property        | abbr    | commit  | status  | notes
 --------        | ----    | ------  | ------  | -----
 display         | `.-d`   | a1a4b80 | stable  |
 position        | `.-ps`  | 790c49b | stable  | and `sticky`
+left            | `.-l`   | c5fecb2 | stable  |
+right           | `.-r`   | c5fecb2 | stable  |
+top             | `.-t`   | c5fecb2 | stable  |
+bottom          | `.-b`   | c5fecb2 | stable  |
 float           | `.-fl`  | 18d1ebd | stable  |
 clear           | `.-cl`  | 18d1ebd | stable  |
 z-index         | `.-z`   | 2856ac6 | stable  | uses same values of (flex-) order
@@ -58,12 +62,12 @@ property              | abbr    | commit  | status  | notes
 --------              | ----    | ------  | ------  | -----
 border                | xxxxxxx | xxxxxxx | removed | too many possible values
 border-width          | `.-r*w` | xxxxxxx | on hold | adding in v0.9.0+
-border-style          | `.-r*s` | bbbb455 | beta    |
-border-color          | `.-r*c` | 0001b5a | beta    |
+border-style          | `.-r*s` | bbbb455 | stable  |
+border-color          | `.-r*c` | 0001b5a | stable  |
 border-radius         | `.-r*r` | xxxxxxx | on hold | adding in v0.9.0+
 outline               | xxxxxxx | xxxxxxx | removed | too many possible values
 background-image      | `.-bi`  | 25dc49b | stable  |
-background-position   | `.-bp`  | 0a81684 | beta    |
+background-position   | `.-bp`  | 0a81684 | stable  |
 background-size       | `.-bz`  | 7f839d4 | stable  |
 background-repeat     | `.-br`  | 7f839d4 | stable  | `space`, `round` not supported
 background-attachment | `.-ba`  | 7f839d4 | stable  |
