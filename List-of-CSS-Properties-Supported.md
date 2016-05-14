@@ -42,7 +42,7 @@ property       | abbr   | commit  | status  | notes
 --------       | ----   | ------  | ------  | -----
 font-style     | `.-fs` | cef5817 | stable  |
 font-variant   | `.-fv` | 2fc3b9d | stable  |
-font-weight    | `.-fw` | 3ac1a52 | stable  |
+font-weight    | `.-fw` | 3ac1a52 | stable  | `400` replaces `4` (etc.) in v0.9.0+
 font-size      | `.-fz` | d4df191 | stable  | powers of 2 multiples of 16px
 font-family    | `.-ff` | c4d79cd | stable  |
 line-height    | `.-lh` | be44488 | stable  |
