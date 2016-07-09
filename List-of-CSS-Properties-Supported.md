@@ -23,7 +23,7 @@ align-content   | `.-xac` | 6f068f6 | stable  | old abbr: `.-xc`
 align-items     | `.-xai` | 6f068f6 | stable  | old abbr: `.-xi`
 align-self      | `.-xas` | 6f068f6 | stable  | old abbr: `.-xs`
 order           | `.-xo`  | 6aa1a72 | stable  | old abbr: `.-o`
-flex            | `.-xx`  | xxxxxxx | removed | too many values
+flex            | `.-x`   | dd4f1bb | beta    | values same as percentages from width
 
 ### Box Structure
 
