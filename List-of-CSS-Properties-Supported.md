@@ -29,7 +29,7 @@ flex            | `.-xx`  | xxxxxxx | removed | too many values
 
 property   | abbr   | commit  | status  | notes
 --------   | ----   | ------  | ------  | -----
-box-sizing | `.-xz` | b10a286 | stable  |
+box-sizing | `.-kz` | b10a286 | stable  | old abbr `.-xz`
 width      | `.-w`  | a74a2f7 | stable  |
 height     | `.-h`  | xxxxxxx | on hold | may use width values
 padding    | `.-p*` | 62d919c | stable  |
@@ -74,7 +74,7 @@ background-attachment | `.-ba`  | 7f839d4 | stable  |
 background-origin     | `.-bo`  | 7f839d4 | stable  |
 background-clip       | `.-bk`  | 7f839d4 | stable  |
 background-color      | `.-bc`  | ad184b0 | stable  |
-box-shadow            | `.-xs`  | e12ff9e | stable  |
+box-shadow            | `.-ks`  | e12ff9e | stable  | old abbr `.-xs`
 overflow              | `.-of`  | 74a1393 | stable  |
 opacity               | `.-o`   | 5e327a4 | stable  | `0`, `0.5`, and `1` supported
 visibility            | `.-v`   | d02123b | stable  |
