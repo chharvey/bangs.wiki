@@ -61,10 +61,10 @@ page-break-before, page-break-after | `.-pbb`, `.-pba`| e8aa4b0 | stable |
 property              | abbr    | commit  | status  | notes
 --------              | ----    | ------  | ------  | -----
 border                | xxxxxxx | xxxxxxx | removed | too many possible values
-border-width          | `.-r*w` | xxxxxxx | on hold | adding in v0.9.0+
+border-width          | `.-r*w` | xxxxxxx | on hold |
 border-style          | `.-r*s` | bbbb455 | stable  |
 border-color          | `.-r*c` | 0001b5a | stable  |
-border-radius         | `.-r*r` | xxxxxxx | on hold | adding in v0.9.0+
+border-radius         | `.-r*r` | xxxxxxx | on hold |
 outline               | xxxxxxx | xxxxxxx | removed | too many possible values
 background-image      | `.-bi`  | 25dc49b | stable  |
 background-position   | `.-bp`  | 0a81684 | stable  |
@@ -89,9 +89,9 @@ text-decoration     | `.-td`  | d309977 | stable  |
 text-shadow         | `.-ts`  | e12ff9e | stable  |
 text-overflow       | `.-to`  | 6c1dcfc | stable  |
 list-style-type     | `.-lst` | 25f12a4 | stable  |
-list-style-position | `.-lsp` | 3456b7d | stable  |
+list-style-position | `.-lsp` | 3456b7d | stable  | #21 adds `lower-latin` and `upper-latin`
 list-style-image    | `.-lsi` | 7598627 | stable  |
-quotes              | xxxxxxx | xxxxxxx | removed | other than `none`, values are strings
+quotes              | xxxxxxx | xxxxxxx | on hold | other than `none` (#4), values are strings
 color               | `.-c`   | a12c6a9 | stable  |
 
 ### Other
